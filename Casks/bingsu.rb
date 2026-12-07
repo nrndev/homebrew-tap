@@ -1,6 +1,6 @@
 cask "bingsu" do
-  version "0.1.1"
-  sha256 "c3bcf22187409aac7aa8ee524636327b614a096dd77826463dce20c917fabb91"
+  version "0.1.2"
+  sha256 "24bce214315f8d8116eecbbaba3ffe59bdb55cabad0fb90aa02cc747bf4350d9"
 
   url "https://github.com/nrndev/bingsu/releases/download/v#{version}/Bingsu-mac-arm64.dmg"
   name "Bingsu"
